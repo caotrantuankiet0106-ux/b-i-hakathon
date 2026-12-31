@@ -265,4 +265,79 @@ tfoot td {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
 }
 
-/* Pha 2: để trống */
+/* Mục 4.7: Responsive mobile-first */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.banner {
+  aspect-ratio: 3 / 1;
+  object-fit: cover;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.header-inner {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.main-nav ul {
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+
+.search-form {
+  flex-wrap: wrap;
+}
+
+.card-list {
+  gap: 1.5rem;
+}
+
+.card {
+  flex: 1 1 100%;
+  min-width: 0;
+}
+
+@media (min-width: 600px) {
+  .card {
+    flex-basis: 48%;
+  }
+}
+
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .main-nav ul {
+    flex-wrap: nowrap;
+  }
+
+  .search-form {
+    flex-wrap: nowrap;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  .header-inner {
+    flex-wrap: nowrap;
+  }
+
+  .search-form {
+    margin-right: 0;
+  }
+
+  .card {
+    flex-basis: 31%;
+  }
+}
